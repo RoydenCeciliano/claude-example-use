@@ -1,0 +1,258 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1771691808959,
+  "projectRoot": "/home/roypdevs/Documents/personal/claude-example-use/claude-example-use",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "next",
+        "version": "15.2.3",
+        "category": "fullstack"
+      },
+      {
+        "name": "react",
+        "version": "19.0.0",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.0.0",
+        "category": "frontend"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "build": "next build",
+      "check": "next lint && tsc --noEmit",
+      "db:generate": "prisma migrate dev",
+      "db:migrate": "prisma migrate deploy",
+      "db:push": "prisma db push",
+      "db:studio": "prisma studio",
+      "dev": "next dev --turbo",
+      "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
+      "format:write": "prettier --write \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
+      "postinstall": "prisma generate",
+      "lint": "next lint",
+      "lint:fix": "next lint --fix",
+      "preview": "next build && next start",
+      "start": "next start",
+      "typecheck": "tsc --noEmit"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": "ES modules",
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "generated": {
+      "path": "generated",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1771691808888,
+      "keyFiles": []
+    },
+    "prisma": {
+      "path": "prisma",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1771691808889,
+      "keyFiles": [
+        "schema.prisma"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 1,
+      "lastAccessed": 1771691808919,
+      "keyFiles": [
+        "favicon.ico"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 1,
+      "lastAccessed": 1771691808928,
+      "keyFiles": [
+        "env.js"
+      ]
+    },
+    "src/app": {
+      "path": "src/app",
+      "purpose": "Application code",
+      "fileCount": 2,
+      "lastAccessed": 1771691808931,
+      "keyFiles": [
+        "layout.tsx",
+        "page.tsx"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "package.json",
+      "accessCount": 1,
+      "lastAccessed": 1771691832981,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 1,
+      "lastAccessed": 1771691833503,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 1,
+      "lastAccessed": 1771691834117,
+      "type": "file"
+    },
+    {
+      "path": "next.config.js",
+      "accessCount": 1,
+      "lastAccessed": 1771691834508,
+      "type": "file"
+    },
+    {
+      "path": "prisma/schema.prisma",
+      "accessCount": 1,
+      "lastAccessed": 1771691835016,
+      "type": "file"
+    },
+    {
+      "path": ".env.example",
+      "accessCount": 1,
+      "lastAccessed": 1771691835467,
+      "type": "file"
+    },
+    {
+      "path": "src/server/api/root.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691839026,
+      "type": "file"
+    },
+    {
+      "path": "src/server/api/trpc.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691839535,
+      "type": "file"
+    },
+    {
+      "path": "src/server/api/routers/post.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691840157,
+      "type": "file"
+    },
+    {
+      "path": "src/server/db.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691840912,
+      "type": "file"
+    },
+    {
+      "path": "src/server/auth/config.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691841576,
+      "type": "file"
+    },
+    {
+      "path": "src/server/auth/index.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691841877,
+      "type": "file"
+    },
+    {
+      "path": "src/env.js",
+      "accessCount": 1,
+      "lastAccessed": 1771691842285,
+      "type": "file"
+    },
+    {
+      "path": "src/trpc/react.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1771691842793,
+      "type": "file"
+    },
+    {
+      "path": "src/trpc/server.ts",
+      "accessCount": 1,
+      "lastAccessed": 1771691843296,
+      "type": "file"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1771691843963,
+      "type": "file"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1771691844312,
+      "type": "file"
+    },
+    {
+      "path": "src/app/_components/post.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1771691844989,
+      "type": "file"
+    },
+    {
+      "path": "eslint.config.js",
+      "accessCount": 1,
+      "lastAccessed": 1771691846022,
+      "type": "file"
+    },
+    {
+      "path": "prettier.config.js",
+      "accessCount": 1,
+      "lastAccessed": 1771691846095,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 1,
+      "lastAccessed": 1771691914016,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
